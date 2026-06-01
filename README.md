@@ -1,6 +1,6 @@
 # 👋 Hola, soy Ligia Puertas
 
-## Ingeniera en Informática | Especialista .NET
+## Ingeniero en Informática | Especialista .NET
 
 Con más de 15 años de experiencia en desarrollo de software para los sectores de **banca, seguros y logística**.
 
