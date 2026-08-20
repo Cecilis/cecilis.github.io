@@ -1,357 +1,412 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ligia Puertas | .NET Developer </title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio profesional de Ligia Cecilia Puertas Jaimes — Ingeniero en Informática y Desarrollador .NET Senior.">
+  <title>Ligia Puertas · .NET Senior</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
-    <!-- Navegación -->
-    <nav class="navbar">
-        <div class="nav-container">
-           <div class="nav-logo">
-                <img src="logo .png" alt="Logo" class="logo-img">
-                <span>Ligia Puertas</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#experiencia">Experiencia</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-            </ul>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+  <div class="noise"></div>
+  <div class="grid-bg"></div>
 
-    <!-- Hero / Inicio -->
-    <section id="inicio" class="hero">
-        <div class="hero-content">
-            <div class="hero-badge">.NET Developer | Full Stack</div>
-            <h1>Ligia Puertas</h1>
-            <p class="hero-subtitle">Desarrolladora de software con experiencia en <strong>.NET, Python, JavaScript</strong> y arquitecturas backend. Apasionada por el código limpio, las buenas prácticas y la evolución tecnológica constante.</p>
-            <div class="hero-buttons">
-                <a href="CV.pdf" download class="btn btn-primary">
-                    <i class="fas fa-download"></i> Descargar CV
-                </a>
-                <a href="#proyectos" class="btn btn-outline">
-                    <i class="fas fa-code-branch"></i> Ver Proyectos
-                </a>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio"><span>LP</span> / PORTFOLIO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experiencia">Experiencia</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="#formacion">Formación</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-primary btn-sm px-3" href="assets/Ligia_Puertas_CV.pdf" target="_blank" download>Descargar CV</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="inicio">
+    <section class="hero section-pad">
+      <div class="container position-relative">
+        <div class="hero-orb orb-one"></div>
+        <div class="hero-orb orb-two"></div>
+
+        <div class="row align-items-center g-5">
+          <div class="col-lg-8">
+            <div class="eyebrow reveal"><span class="pulse"></span> INGENIERO EN INFORMÁTICA · .NET SENIOR</div>
+            <h1 class="display-title reveal">
+              Desarrollo software
+              <span>que evoluciona</span>
+              sin perder el negocio.
+            </h1>
+            <p class="hero-copy reveal">
+              Más de <strong>15 años</strong> desarrollando, manteniendo y modernizando aplicaciones
+              para banca, seguros, logística y otros entornos de negocio.
+            </p>
+
+            <div class="hero-actions reveal">
+              <a class="btn btn-primary btn-lg" href="#proyectos">Ver proyectos <span>↗</span></a>
+              <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/ligiapuertas" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
             </div>
-            <div class="hero-social">
-                <a href="https://github.com/cecilis" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
-                <a href="https://linkedin.com/in/ligiapuertas" target="_blank" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                <a href="mailto:ligiapuertas@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+
+            <div class="hero-stats reveal">
+              <div><strong>15+</strong><span>Años de experiencia</span></div>
+              <div><strong>.NET</strong><span>Especialización principal</span></div>
+              <div><strong>LATAM + ES</strong><span>Trabajo remoto internacional</span></div>
             </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="profile-card reveal">
+              <div class="profile-glow"></div>
+              <div class="profile-photo-wrap">
+                <img src="assets/profile-placeholder.png" alt="Espacio reservado para foto profesional">
+                <span class="status-dot" title="Disponible para conectar"></span>
+              </div>
+              <div class="profile-meta">
+                <span class="mini-label">PERFIL</span>
+                <h2>Ligia Cecilia<br>Puertas Jaimes</h2>
+                <p>Ingeniero en Informática<br>Desarrollador .NET Senior</p>
+              </div>
+              <div class="profile-links">
+                <a href="mailto:ligiapuertas@gmail.com">ligiapuertas@gmail.com</a>
+                <a href="https://www.linkedin.com/in/ligiapuertas" target="_blank" rel="noopener">linkedin.com/in/ligiapuertas ↗</a>
+              </div>
+            </div>
+          </div>
         </div>
+
+        <div class="scroll-hint">SCROLL <span></span></div>
+      </div>
     </section>
 
-    <!-- Sobre Mí (versión más técnica y neutral) -->
-    <section id="sobre-mi" class="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Perfil Técnico</span>
-                <h2>Sobre Mí</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Soy desarrolladora de software con más de una década de experiencia construyendo, manteniendo y evolucionando aplicaciones para distintos sectores. He trabajado de forma remota para empresas en Latinoamérica, integrando APIs REST/SOAP, optimizando bases de datos y automatizando despliegues.</p>
-                    <p>A lo largo de mi trayectoria he utilizado <strong>C#, VB.NET, Python y JavaScript</strong> en diversos frameworks como .NET Core, ASP.NET MVC, WPF, Django, y también he trabajado con frontend en Angular, React y jQuery. En el backend he implementado microservicios, message brokers (RabbitMQ, MassTransit) y caching con Redis.</p>
-                    <p>Me interesa la aplicación de inteligencia artificial para optimizar el desarrollo (Copilot, Gemini, DeepSeek, ChatGPT) y disfruto enfrentándome a desafíos técnicos que requieren aprendizaje continuo.</p>
-                    <a href="cv.pdf" download class="btn btn-small">
-                        <i class="fas fa-file-pdf"></i> Ver CV completo
-                    </a>
-                </div>                
-                <div class="about-highlights">
-                    <div class="highlight-card">
-                        <i class="fas fa-laptop-code"></i>
-                        <h4>10+ años</h4>
-                        <p>de experiencia</p>
-                    </div>
-                    <div class="highlight-card">
-                        <i class="fas fa-globe"></i>
-                        <h4>100% remoto</h4>
-                        <p>para Latinoamérica</p>
-                    </div>
-                    <div class="highlight-card">
-                        <i class="fas fa-layer-group"></i>
-                        <h4>Full Stack</h4>
-                        <p>backend + frontend</p>
-                    </div>
-                </div>
-            </div>
+    <section id="perfil" class="section-pad section-dark">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">01</span>
+          <div>
+            <span class="eyebrow">PERFIL PROFESIONAL</span>
+            <h2>Experiencia para entender sistemas complejos.</h2>
+          </div>
         </div>
+
+        <div class="row g-5">
+          <div class="col-lg-7">
+            <div class="profile-text reveal">
+              <p>
+                Soy desarrolladora de software con más de 15 años de experiencia trabajando en aplicaciones
+                para <strong>banca, seguros, logística</strong> y otros entornos de negocio.
+              </p>
+              <p>
+                Una parte importante de mi trayectoria ha estado ligada a sistemas que ya existen y que
+                necesitan seguir funcionando, evolucionar y adaptarse a nuevas necesidades. Esto me ha llevado
+                a desarrollar una experiencia especialmente orientada a <strong>entender sistemas complejos,
+                resolver problemas y modernizarlos de forma progresiva</strong>, sin perder de vista el contexto
+                en el que fueron construidos.
+              </p>
+              <p>
+                Mi experiencia se concentra principalmente en el ecosistema <strong>.NET</strong>, con C#,
+                ASP.NET Core, .NET Framework, MVC, WebForms y WPF, además del desarrollo e integración de APIs
+                REST y SOAP, bases de datos, microservicios y herramientas de DevOps.
+              </p>
+              <p>
+                He trabajado tanto en desarrollo de nuevas funcionalidades como en mantenimiento, corrección
+                de problemas, integración entre sistemas y procesos de modernización.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="principles-card reveal">
+              <div class="principle">
+                <span>01</span>
+                <div><strong>Entender</strong><p>El negocio, el sistema existente y el problema real.</p></div>
+              </div>
+              <div class="principle">
+                <span>02</span>
+                <div><strong>Resolver</strong><p>Con soluciones que tengan sentido hoy y mañana.</p></div>
+              </div>
+              <div class="principle">
+                <span>03</span>
+                <div><strong>Evolucionar</strong><p>Modernizando sin perder de vista lo que ya funciona.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-strip reveal">
+          <div><span>BA</span><p>Banca</p></div>
+          <div><span>SE</span><p>Seguros</p></div>
+          <div><span>LO</span><p>Logística</p></div>
+          <div><span>AI</span><p>IA aplicada</p></div>
+          <div><span>DX</span><p>Modernización</p></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Habilidades (más amplio, neutral) -->
-    <section id="habilidades" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Stack Tecnológico</span>
-                <h2>Habilidades</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> Lenguajes</h3>
-                    <div class="skill-items">
-                        <span>C#</span><span>VB.NET</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>VBScript</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-cubes"></i> Backend & Frameworks</h3>
-                    <div class="skill-items">
-                        <span>.NET Core 6/7/8/9</span><span>.NET Framework</span><span>ASP.NET MVC</span><span>WebForms</span><span>WPF</span><span>Django</span><span>Entity Framework</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> Bases de Datos</h3>
-                    <div class="skill-items">
-                        <span>SQL Server</span><span>PostgreSQL</span><span>Oracle</span><span>MySQL</span><span>MongoDB</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-cloud"></i> DevOps & Cloud</h3>
-                    <div class="skill-items">
-                        <span>Azure DevOps</span><span>GitHub Actions</span><span>CI/CD</span><span>Git</span><span>GitLab</span><span>TFS</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-plug"></i> Arquitectura & Integración</h3>
-                    <div class="skill-items">
-                        <span>REST APIs</span><span>SOAP Web Services</span><span>Microservicios</span><span>Redis</span><span>RabbitMQ</span><span>MassTransit</span><span>Sockets</span><span>MQTT</span>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-chalkboard"></i> Frontend & UI</h3>
-                    <div class="skill-items">
-                        <span>Angular</span><span>React</span><span>jQuery</span><span>Bootstrap</span><span>KnockoutJS</span><span>Telerik</span>
-                    </div>
-                </div>
-            </div>
+    <section id="experiencia" class="section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">02</span>
+          <div>
+            <span class="eyebrow">TRAYECTORIA</span>
+            <h2>15+ años construyendo y evolucionando software.</h2>
+          </div>
         </div>
+
+        <div class="timeline">
+          <article class="timeline-item featured reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">JUN 2026 — PRESENTE</div>
+            <div class="timeline-content">
+              <div class="job-top"><div><span class="job-type">REMOTO · VENEZUELA</span><h3>Java 8 / Angular 19 — ITSS</h3></div><span class="job-no">01</span></div>
+              <p>Mantenimiento y evolución de una aplicación utilizada por un banco importante en Venezuela.</p>
+              <div class="chips"><span>Java 8</span><span>Spring 2.7</span><span>Angular 19</span><span>Git</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">OCT 2025 — JUN 2026</div>
+            <div class="timeline-content">
+              <div class="job-top"><div><span class="job-type">FREELANCE · CHILE</span><h3>Desarrollador .NET</h3></div><span class="job-no">02</span></div>
+              <p>Modernización progresiva de una solución ASP.NET Framework 4.5 WebForms hacia ASP.NET Core 9 MVC, trabajando además sobre SQL Server, concurrencia y componentes críticos.</p>
+              <div class="chips"><span>.NET 9</span><span>ASP.NET MVC</span><span>C#</span><span>SQL Server</span><span>Bitbucket</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">OCT 2023 — OCT 2025</div>
+            <div class="timeline-content">
+              <div class="job-top"><div><span class="job-type">REMOTO · VENEZUELA</span><h3>Desarrollador .NET — ITSS</h3></div><span class="job-no">03</span></div>
+              <p>Desarrollo y modernización de interfaces para una aplicación de control operacional de taquilla y oficinas administrativas de un banco de primer nivel.</p>
+              <div class="chips"><span>.NET 7</span><span>WPF</span><span>REST API</span><span>C#</span><span>GitLab</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">MAR 2022 — OCT 2023</div>
+            <div class="timeline-content">
+              <div class="job-top"><div><span class="job-type">REMOTO · ARGENTINA</span><h3>Programador .NET — SISTRAN</h3></div><span class="job-no">04</span></div>
+              <p>Mantenimiento y evolución de una aplicación web configurable para el sector asegurador, con Azure DevOps, Pull Requests, code review y Scrum.</p>
+              <div class="chips"><span>.NET Framework 4.7</span><span>ASP.NET MVC</span><span>REST</span><span>Azure DevOps</span><span>SQL Server</span></div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">MAR 2021 — MAR 2022</div>
+            <div class="timeline-content">
+              <div class="job-top"><div><span class="job-type">REMOTO · PANAMÁ / VENEZUELA</span><h3>Desarrollador .NET — Cleteci</h3></div><span class="job-no">05</span></div>
+              <p>Mantenimiento y evolución de una aplicación del sector asegurador para la gestión de pólizas de autos, trabajando diariamente con arquitectura de microservicios y mensajería.</p>
+              <div class="chips"><span>.NET Core 3.1</span><span>Microservicios</span><span>Redis</span><span>MassTransit</span><span>PostgreSQL</span></div>
+            </div>
+          </article>
+
+          <details class="older-exp reveal">
+            <summary>Ver experiencia anterior · 2005 — 2020 <span>+</span></summary>
+            <div class="older-grid">
+              <div><strong>2020</strong><p>Freelance · Costa Rica — .NET / Windows Service</p><p>Freelance · España — Python / MQTT / Django</p><p>Freelance · Perú — .NET / MySQL</p><p>Freelance · Chile — ASP / IIS</p><p>Freelance · Venezuela — ReactJS / WebForms</p></div>
+              <div><strong>2017 — 2019</strong><p>Freelance · Venezuela — Angular 7 / .NET</p><p>Freelance · México — SAT / SAP / SOAP</p><p>3D Link · Argentina — ASP.NET MVC / Angular</p></div>
+              <div><strong>2012 — 2016</strong><p>Campus Virtual I.B. — Telerik / WebForms</p><p>Keystone C.A. — Python / Django / Flask</p><p>MGI Accusys Technologies — VB.NET / SQL Server</p></div>
+              <div><strong>2005 — 2010</strong><p>Grupo Intec Soluciones — ASP.NET / C#</p><p>Bicentenario Banco Universal — aplicaciones intranet</p><p>Central Banco Universal — core bancario / Sockets</p><p>Pasante — Central Banco Universal</p></div>
+            </div>
+          </details>
+        </div>
+      </div>
     </section>
 
-    <!-- Experiencia - más neutral, destacando tecnologías -->
-    <section id="experiencia" class="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Trayectoria</span>
-                <h2>Experiencia Profesional</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-date">2025 - Presente</div>
-                    <div class="timeline-content">
-                        <h3>Desarrollador .NET (Freelance)</h3>
-                        <h4>Remoto</h4>
-                        <ul>
-                            <li>Actualización arquitectónica de aplicación legacy a .NET Core 9 y ASP.NET MVC</li>
-                            <li>Rediseño de componentes con problemas de concurrencia y manejo de estado</li>
-                            <li>Modernización progresiva de interfaz de usuario</li>
-                        </ul>
-                        <div class="tech-stack">.NET Core 9 · ASP.NET MVC · C# · PostgreSQL · Git</div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2023 - 2025</div>
-                    <div class="timeline-content">
-                        <h3>Desarrollador .NET | Desarrollo.net</h3>
-                        <h4>ITSS - Venezuela (Remoto)</h4>
-                        <ul>
-                            <li>Desarrollo de aplicación de escritorio con WPF y consumo de APIs REST</li>
-                            <li>Optimización de rendimiento y reducción de tiempos de espera</li>
-                            <li>Integración con sistemas core vía Sockets</li>
-                        </ul>
-                        <div class="tech-stack">.NET Core 7 · WPF · C# · API REST · NSwagger · GitLab</div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2022 - 2023</div>
-                    <div class="timeline-content">
-                        <h3>Programador .NET</h3>
-                        <h4>SISTRAN - Argentina (Remoto)</h4>
-                        <ul>
-                            <li>Mantenimiento y evolución de aplicación web configurable</li>
-                            <li>Automatización de despliegues con pipelines CI/CD</li>
-                            <li>Desarrollo de nuevos módulos a medida</li>
-                        </ul>
-                        <div class="tech-stack">.NET Framework 4.7 · MVC · SQL Server · Azure DevOps · Crystal Reports</div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2021 - 2022</div>
-                    <div class="timeline-content">
-                        <h3>Desarrollador .NET</h3>
-                        <h4>Cleteci - Panamá/Venezuela (Remoto)</h4>
-                        <ul>
-                            <li>Trabajo con arquitectura de microservicios</li>
-                            <li>Implementación de mensajería asíncrona con MassTransit y caching con Redis</li>
-                            <li>Participación activa en ceremonias Scrum</li>
-                        </ul>
-                        <div class="tech-stack">.NET Core 3.1 · Microservicios · Redis · MassTransit · PostgreSQL</div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">2019 - 2020</div>
-                    <div class="timeline-content">
-                        <h3>Desarrollador Freelance (Múltiples proyectos)</h3>
-                        <h4>Clientes en Latinoamérica y España</h4>
-                        <ul>
-                            <li>Implementación de servidor MQTT con Python/Django para IoT</li>
-                            <li>Desarrollo de servicios Windows en .NET para sincronización de datos</li>
-                            <li>Mantenimiento de aplicaciones web con ASP Clásico, ReactJS y Angular</li>
-                            <li>Consumo de SOAP Web Services e integración con SAP</li>
-                        </ul>
-                        <div class="tech-stack">Django · MQTT · .NET Framework · React · Angular · SOAP · SAP</div>
-                    </div>
-                </div>
-            </div>
+    <section id="proyectos" class="section-pad section-dark">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">03</span>
+          <div>
+            <span class="eyebrow">EXPERIENCIAS DESTACADAS</span>
+            <h2>Problemas reales. Modernización con contexto.</h2>
+          </div>
         </div>
+
+        <div class="project-grid">
+          <article class="project-card project-main reveal">
+            <div class="project-number">01</div>
+            <span class="project-tag">BANCA · MODERNIZACIÓN</span>
+            <h3>Modernización de aplicación bancaria</h3>
+            <p>Migración progresiva desde tecnología legacy hacia WPF y APIs REST, con rediseño de interfaz, eliminación de funcionalidades obsoletas y trabajo sobre bloqueos y tiempos de espera.</p>
+            <div class="project-tech">.NET 7 · WPF · C# · REST · Sockets</div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">02</div>
+            <span class="project-tag">LEGACY → MODERNO</span>
+            <h3>WebForms → ASP.NET Core 9</h3>
+            <p>Nueva aplicación desarrollada en paralelo a producción, preservando la funcionalidad de negocio mientras se modernizaban componentes, consultas SQL y manejo de concurrencia.</p>
+            <div class="project-tech">.NET 9 · MVC · SQL Server · Git</div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">03</div>
+            <span class="project-tag">SEGUROS · ARQUITECTURA</span>
+            <h3>Microservicios para pólizas</h3>
+            <p>Mantenimiento y evolución de una solución basada en microservicios con mensajería y Redis para optimización de consultas.</p>
+            <div class="project-tech">.NET Core 3.1 · MassTransit · Redis · PostgreSQL</div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">04</div>
+            <span class="project-tag">INTEGRACIÓN</span>
+            <h3>SAT / SAP</h3>
+            <p>Procesamiento y verificación de facturas electrónicas mediante servicios SOAP del SAT y actualización de estados en SAP, incluyendo respaldos XML y PDF.</p>
+            <div class="project-tech">.NET Framework · SOAP · SAP Libraries</div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-number">05</div>
+            <span class="project-tag">BANCA · CORE</span>
+            <h3>Integración con Core Bancario</h3>
+            <p>Aplicaciones vinculadas a cobranzas, pagos a proveedores, control de efectivo, cheques y nóminas, con integración mediante Sockets.</p>
+            <div class="project-tech">ASP.NET · C# · SQL Server · Sockets</div>
+          </article>
+
+          <article class="project-card reveal ai-project">
+            <div class="project-number">06</div>
+            <span class="project-tag">IA · EXPLORACIÓN</span>
+            <h3>IA aplicada al desarrollo</h3>
+            <p>Exploración de IA más allá de la generación de código: prompting, GitHub Copilot, Claude API, MCP, Agent Skills y Claude Code.</p>
+            <div class="project-tech">Copilot · Claude API · MCP · Agent Skills</div>
+          </article>
+        </div>
+
+        <div class="personal-project reveal">
+          <div>
+            <span class="eyebrow">PROYECTO PERSONAL</span>
+            <h3>.NET · Docker · CI/CD</h3>
+            <p>API REST con .NET 10 / ASP.NET Core, Swagger/OpenAPI, Docker multi-stage, Docker Compose, Health Check, GitHub Actions y despliegue en Railway.</p>
+          </div>
+          <a href="https://github.com/Cecilis/dotnet-docker-cicd" target="_blank" rel="noopener" class="btn btn-ghost">Ver repositorio ↗</a>
+        </div>
+      </div>
     </section>
 
-    <!-- Proyectos Destacados - mostrando diversidad técnica -->
-    <section id="proyectos" class="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">Portafolio Técnico</span>
-                <h2>Proyectos Destacados</h2>
-                <div class="section-divider"></div>
-            </div>
-            <div class="projects-grid">
-                <!-- Proyecto 1 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-sync-alt"></i>
-                    </div>
-                    <h3>Actualización a .NET Core 9</h3>
-                    <p>Actualización de aplicación existente desde .NET Framework 4.5 WebForms a .NET Core 9, modernizando la arquitectura y mejorando el rendimiento sin afectar la operación del sistema.</p>
-                    <div class="project-tech">
-                        <span>.NET Core 9</span><span>C#</span><span>MVC</span><span>PostgreSQL</span>
-                    </div>
-                    <a href="https://github.com/cecilis" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Proyecto 2 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-desktop"></i>
-                    </div>
-                    <h3>Aplicación Escritorio WPF</h3>
-                    <p>Desarrollo de aplicación de escritorio empresarial usando WPF, consumo de APIs REST y optimización de rendimiento para manejo de transacciones en tiempo real.</p>
-                    <div class="project-tech">
-                        <span>.NET Core 7</span><span>WPF</span><span>REST API</span><span>GitLab</span>
-                    </div>
-                    <a href="https://github.com/cecilis/IntratecApp" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Proyecto 3 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-microservices"></i>
-                    </div>
-                    <h3>Microservicios .NET Core</h3>
-                    <p>Trabajo con arquitectura de microservicios usando MassTransit para mensajería asíncrona y Redis para caching y optimización de consultas.</p>
-                    <div class="project-tech">
-                        <span>.NET Core 3.1</span><span>MassTransit</span><span>Redis</span><span>PostgreSQL</span>
-                    </div>
-                    <a href="https://github.com/cecilis" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Proyecto 4 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>IoT con Python/Django</h3>
-                    <p>Implementación de servidor MQTT para recolección de datos de sensores y desarrollo de aplicación Django para visualización y control.</p>
-                    <div class="project-tech">
-                        <span>Python</span><span>Django</span><span>MQTT</span><span>MongoDB</span><span>RabbitMQ</span>
-                    </div>
-                    <a href="https://github.com/cecilis/control_aforo" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Proyecto 5 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Integración SOAP + SAP</h3>
-                    <p>Desarrollo de aplicación web para verificación de facturas electrónicas contra sistema SAT, consumo de SOAP Web Services y actualización de estatus en SAP.</p>
-                    <div class="project-tech">
-                        <span>.NET Framework 4.5</span><span>SOAP</span><span>SAP</span><span>C#</span>
-                    </div>
-                    <a href="https://github.com/cecilis" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-
-                <!-- Proyecto 6 -->
-                <div class="project-card">
-                    <div class="project-icon">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <h3>Aplicación con Angular 7</h3>
-                    <p>Desarrollo de aplicación web para cotizaciones con Angular 7 en frontend, API REST en .NET y Entity Framework para acceso a datos.</p>
-                    <div class="project-tech">
-                        <span>Angular 7</span><span>.NET Core</span><span>Entity Framework</span><span>REST API</span>
-                    </div>
-                    <a href="https://github.com/cecilis" target="_blank" class="project-link">
-                        Ver en GitHub <i class="fas fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
+    <section id="stack" class="section-pad">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">04</span>
+          <div>
+            <span class="eyebrow">STACK TÉCNICO</span>
+            <h2>Una caja de herramientas amplia, con .NET como núcleo.</h2>
+          </div>
         </div>
+
+        <div class="stack-filter reveal">
+          <button class="filter active" data-filter="all">Todo</button>
+          <button class="filter" data-filter="dotnet">.NET</button>
+          <button class="filter" data-filter="frontend">Frontend</button>
+          <button class="filter" data-filter="data">Datos</button>
+          <button class="filter" data-filter="devops">DevOps</button>
+          <button class="filter" data-filter="ai">IA</button>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card reveal" data-cat="dotnet"><span class="stack-icon">C#</span><h3>C# / .NET</h3><p>.NET Core 3.1 · .NET 6/7/9 · .NET Framework 3.5–4.8</p></div>
+          <div class="stack-card reveal" data-cat="dotnet"><span class="stack-icon">API</span><h3>Backend & APIs</h3><p>ASP.NET Core · MVC · WebForms · Web API · REST · SOAP · Entity Framework</p></div>
+          <div class="stack-card reveal" data-cat="frontend"><span class="stack-icon">UI</span><h3>Frontend</h3><p>Angular 2/7/19 · ReactJS · JavaScript · TypeScript · jQuery · Bootstrap · WPF</p></div>
+          <div class="stack-card reveal" data-cat="data"><span class="stack-icon">DB</span><h3>Datos</h3><p>SQL Server · PostgreSQL · Oracle · MySQL · MongoDB · Redis</p></div>
+          <div class="stack-card reveal" data-cat="dotnet"><span class="stack-icon">MQ</span><h3>Integración</h3><p>Microservicios · MassTransit · RabbitMQ · Sockets · MQTT · Windows Services</p></div>
+          <div class="stack-card reveal" data-cat="devops"><span class="stack-icon">CI</span><h3>DevOps</h3><p>Azure DevOps · Git · GitHub Actions · GitLab · Bitbucket · TFS · SVN</p></div>
+          <div class="stack-card reveal" data-cat="devops"><span class="stack-icon">SD</span><h3>Metodologías</h3><p>Scrum · refinamiento · planificación de sprints · Pull Requests · code review</p></div>
+          <div class="stack-card reveal" data-cat="ai"><span class="stack-icon">AI</span><h3>IA aplicada</h3><p>GitHub Copilot · prompting · Claude API · MCP · Agent Skills · Claude Code</p></div>
+        </div>
+
+        <div class="languages reveal">
+          <div><span>Lenguajes</span><strong>C# · VB.NET · Python · JavaScript · TypeScript · Java 8</strong></div>
+          <div><span>Idiomas</span><strong>Español nativo · Inglés B1/B2</strong></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">Ligia Puertas</div>
-                <p>.NET Developer | Full Stack | Apasionada por la tecnología</p>
-                <div class="footer-social">
-                    <a href="https://github.com/cecilis" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="https://linkedin.com/in/ligiapuertas" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="mailto:ligiapuertas@gmail"><i class="fas fa-envelope"></i></a>
-                </div>
-                <div class="footer-copyright">
-                    <p>&copy; 2026 Ligia Puertas. Todos los derechos reservados.</p>
-                </div>
-            </div>
+    <section id="formacion" class="section-pad section-dark">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-index">05</span>
+          <div>
+            <span class="eyebrow">FORMACIÓN</span>
+            <h2>Aprendizaje continuo como parte del oficio.</h2>
+          </div>
         </div>
-    </footer>
 
-    <script>
-        // Menú hamburguesa para móvil
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navLinks = document.querySelector('.nav-links');
+        <div class="row g-5">
+          <div class="col-lg-5 reveal">
+            <div class="education-card">
+              <span class="mini-label">EDUCACIÓN</span>
+              <h3>Ingeniero en Informática</h3>
+              <p>Universidad Centroccidental Lisandro Alvarado (UCLA)</p>
+              <span class="edu-date">1999 — 2005</span>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <div class="cert-grid reveal">
+              <div><span>2026</span><strong>Model Context Protocol</strong><small>Anthropic</small></div>
+              <div><span>2026</span><strong>Agent Skills</strong><small>Anthropic</small></div>
+              <div><span>2026</span><strong>Building with the Claude API</strong><small>Anthropic</small></div>
+              <div><span>2026</span><strong>Claude Code in Action</strong><small>Anthropic</small></div>
+              <div><span>2025</span><strong>REST API · .NET 9 · Blazor</strong><small>LinkedIn Learning</small></div>
+              <div><span>2025</span><strong>EF SET English Certificate</strong><small>47/100 · B1</small></div>
+              <div><span>2020</span><strong>C# avanzado</strong><small>LinkedIn Learning</small></div>
+              <div><span>2020</span><strong>Trabajo remoto para desarrolladores</strong><small>LinkedIn Learning</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        menuToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-        });
+    <section class="cta section-pad">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-grid"></div>
+          <div class="cta-copy">
+            <span class="eyebrow">¿HABLAMOS?</span>
+            <h2>Construir, modernizar<br><span>y seguir aprendiendo.</span></h2>
+            <p>Disponible para conectar con equipos y proyectos donde la experiencia técnica y el contexto de negocio importen.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="mailto:ligiapuertas@gmail.com">Contactar ↗</a>
+              <a class="btn btn-ghost btn-lg" href="assets/Ligia_Puertas_CV.pdf" target="_blank" download>Descargar CV ↓</a>
+            </div>
+          </div>
+          <div class="cta-code">
+            <div><span>class</span> Developer {</div>
+            <div class="indent"><span>stack</span> = <b>".NET"</b>;</div>
+            <div class="indent"><span>focus</span> = <b>"modernization"</b>;</div>
+            <div class="indent"><span>mindset</span> = <b>"continuous learning"</b>;</div>
+            <div>}</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        // Cerrar menú al hacer clic en un enlace
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
-            });
-        });
-    </script>
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <span>© 2026 Ligia Cecilia Puertas Jaimes</span>
+      <span>Ingeniero en Informática · Desarrollador .NET Senior</span>
+      <a href="https://www.linkedin.com/in/ligiapuertas" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
